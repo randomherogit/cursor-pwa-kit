@@ -446,7 +446,16 @@ const ProductList = (props) => {
             className="sf-product-list-page"
             data-testid="sf-product-list-page"
             layerStyle="page"
+            width="100%"
+            maxW="none"
+            mx={0}
             paddingTop={{base: 6, lg: 8}}
+            bg="#05050b"
+            color="gray.100"
+            px={{base: 4, lg: 8}}
+            pb={{base: 8, lg: 12}}
+            minH="100%"
+            backgroundImage="radial-gradient(circle at 10% -10%, rgba(59, 79, 146, 0.28), transparent 42%), radial-gradient(circle at 90% 0%, rgba(162, 89, 255, 0.18), transparent 28%)"
             {...rest}
         >
             <Helmet>
@@ -457,7 +466,15 @@ const ProductList = (props) => {
                     return <meta name={id} content={value} key={id} />
                 })}
             </Helmet>
-            <>
+            <Box
+                maxW="container.xl"
+                mx="auto"
+                border="1px solid"
+                borderColor="rgba(120, 124, 169, 0.35)"
+                borderRadius="xl"
+                bg="rgba(7, 8, 16, 0.88)"
+                p={{base: 4, lg: 6}}
+            >
                 <AbovePageHeader />
                 <PageDesignerPromotionalBanner />
 
@@ -718,7 +735,7 @@ const ProductList = (props) => {
                         )}
                     </Box>
                 </Grid>
-            </>
+            </Box>
             {/* Modal for filter options on mobile */}
             <Modal
                 isOpen={isOpen}

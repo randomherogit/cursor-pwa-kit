@@ -38,9 +38,9 @@ const SizeRefinements = ({filter, toggleFilter, selectedFilters}) => {
                     <Button
                         key={idx}
                         {...styles.swatch}
-                        borderColor={isSelected ? 'black' : 'gray.200'}
-                        backgroundColor={isSelected ? 'black' : 'white'}
-                        color={isSelected ? 'white' : 'gray.900'}
+                        borderColor={isSelected ? 'orange.300' : 'rgba(140, 141, 185, 0.5)'}
+                        backgroundColor={isSelected ? 'orange.400' : 'rgba(18, 21, 38, 0.9)'}
+                        color={isSelected ? 'black' : 'gray.100'}
                         onClick={() => toggleFilter(value, filter.attributeId, isSelected)}
                         aria-checked={isSelected}
                         role="checkbox"

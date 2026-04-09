@@ -24,6 +24,7 @@ const fallback = <Skeleton height="75vh" width="100%" />
 
 // Pages
 const Home = loadable(() => import('./pages/home'), {fallback})
+const About = loadable(() => import('./pages/about'), {fallback})
 const Login = loadable(() => import('./pages/login'), {fallback})
 const Registration = loadable(() => import('./pages/registration'), {
     fallback
@@ -57,6 +58,11 @@ export const routes = [
     {
         path: '/',
         component: Home,
+        exact: true
+    },
+    {
+        path: '/about',
+        component: About,
         exact: true
     },
     {

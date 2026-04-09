@@ -59,7 +59,7 @@ const Footer = ({...otherProps}) => {
                 })
             })
         links.push({
-            href: '/',
+            href: '/about',
             text: intl.formatMessage({
                 id: 'footer.link.about_us',
                 defaultMessage: 'About Us'
@@ -180,7 +180,7 @@ const Footer = ({...otherProps}) => {
                             {intl.formatMessage({
                                 id: 'footer.message.copyright',
                                 defaultMessage:
-                                    'Salesforce or its affiliates. All rights reserved. This is a demo store only. Orders made WILL NOT be processed.'
+                                    'Space Lift. All rights reserved. This is a demo storefront for preview purposes.'
                             })}
                         </Text>
 

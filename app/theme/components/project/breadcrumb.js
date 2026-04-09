@@ -13,12 +13,13 @@ export default {
         icon: {
             display: 'flex',
             boxSize: 4,
-            color: 'grey'
+            color: 'gray.300'
         },
         link: {
             paddingTop: 3,
             paddingBottom: 3,
-            textDecoration: 'none'
+            textDecoration: 'none',
+            color: 'gray.100'
         }
     },
     parts: ['container', 'icon', 'link']

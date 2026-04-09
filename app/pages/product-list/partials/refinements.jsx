@@ -108,14 +108,14 @@ const Refinements = ({
                                         paddingTop={idx !== 0 || itemsBefore ? 6 : 0}
                                         borderBottom={
                                             idx === filters.length - 1
-                                                ? '1px solid gray.200'
+                                                ? '1px solid rgba(140, 141, 185, 0.4)'
                                                 : 'none'
                                         }
                                         paddingBottom={6}
                                         borderTop={
                                             idx === 0 && !itemsBefore
                                                 ? 'none'
-                                                : '1px solid gray.200'
+                                                : '1px solid rgba(140, 141, 185, 0.4)'
                                         }
                                     >
                                         {({isExpanded}) => (
@@ -130,6 +130,7 @@ const Refinements = ({
                                                         textAlign="left"
                                                         fontSize="md"
                                                         fontWeight={600}
+                                                        color="gray.50"
                                                     >
                                                         {filter.label}
                                                     </Heading>

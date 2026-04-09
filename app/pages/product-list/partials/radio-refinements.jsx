@@ -37,6 +37,7 @@ const RadioRefinement = ({filter, value, toggleFilter, isSelected}) => {
                 ml={2}
                 as="button"
                 fontSize="sm"
+                color="gray.100"
                 onClick={() => toggleFilter(value, filter.attributeId, false, false)}
                 aria-label={formatMessage(isSelected ? REMOVE_FILTER : ADD_FILTER, value)}
             >

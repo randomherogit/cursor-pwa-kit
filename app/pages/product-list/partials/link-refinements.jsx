@@ -22,8 +22,11 @@ const LinkRefinements = ({filter}) => {
                         key={value.value}
                         href={`/category/${value.value}`}
                         useNavLink
+                        color="gray.100"
                     >
-                        <Text fontSize="sm">{value.label}</Text>
+                        <Text fontSize="sm" color="gray.100">
+                            {value.label}
+                        </Text>
                     </Link>
                 )
             })}

@@ -33,6 +33,7 @@ const CheckboxRefinements = ({filter, toggleFilter, selectedFilters}) => {
                                 isChecked ? REMOVE_FILTER : ADD_FILTER,
                                 value
                             )}
+                            color="gray.100"
                         >
                             {value.label}
                         </Checkbox>

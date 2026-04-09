@@ -334,7 +334,7 @@ const DrawerMenu = ({
                         <NestedAccordion
                             allowMultiple={true}
                             // NOTE: Modify this content and builder as you see fit.
-                            urlBuilder={() => '/'}
+                            urlBuilder={(item) => (item.id === 'aboutus' ? '/about' : '/')}
                             item={{
                                 id: 'links-root',
                                 items: [

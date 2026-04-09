@@ -10,7 +10,10 @@ export default {
             minWidth: 'xs',
             width: 'full',
             boxShadow: 'base',
-            backgroundColor: 'white'
+            backgroundColor: '#06060c',
+            borderBottom: '1px solid',
+            borderColor: 'rgba(120, 124, 169, 0.35)',
+            color: 'gray.100'
         },
         content: {
             maxWidth: 'container.xxxl',
@@ -37,6 +40,7 @@ export default {
             height: 11,
             minWidth: 'auto',
             marginBottom: [1, 1, 2, 0],
+            color: 'gray.100',
             _focus: {
                 boxShadow: 'outline'
             },

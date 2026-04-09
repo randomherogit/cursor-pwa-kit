@@ -47,8 +47,11 @@ const CategoryLinks = ({category = {}, onSelect = noop}) => {
                                 href={`/category/${id}`}
                                 onClick={onSelect}
                                 useNavLink
+                                color="gray.100"
                             >
-                                <Text fontSize="sm">{name}</Text>
+                                <Text fontSize="sm" color="gray.100">
+                                    {name}
+                                </Text>
                             </Link>
                         )
                     })}

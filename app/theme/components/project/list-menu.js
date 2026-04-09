@@ -54,16 +54,17 @@ export default {
             marginLeft: 3,
             fontSize: 'md',
             fontWeight: 700,
-            color: 'gray.900',
+            color: 'gray.100',
             _hover: {
-                textDecoration: 'none'
+                textDecoration: 'none',
+                color: 'white'
             }
         },
         listMenuTriggerLinkActive: {
             textDecoration: 'none',
             _before: {
                 position: 'absolute',
-                backgroundColor: 'black',
+                backgroundColor: 'orange.300',
                 content: 'attr(name)',
                 height: '2px',
                 color: 'transparent',
@@ -74,7 +75,7 @@ export default {
             textDecoration: 'none',
             _before: {
                 position: 'absolute',
-                backgroundColor: 'black',
+                backgroundColor: 'orange.300',
                 content: 'attr(name)',
                 height: '2px',
                 width: '-webkit-fill-available',

@@ -87,6 +87,7 @@ const ColorRefinements = ({filter, toggleFilter, selectedFilters}) => {
                                 display="flex"
                                 alignItems="center"
                                 fontSize="sm"
+                                color="gray.100"
                                 marginBottom="1px"
                                 aria-hidden="true" // avoid redundant readout since swatch has aria label
                             >

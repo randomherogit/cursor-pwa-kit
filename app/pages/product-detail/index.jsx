@@ -648,6 +648,15 @@ const ProductDetail = () => {
             className="sf-product-detail-page"
             layerStyle="page"
             data-testid="product-details-page"
+            width="100%"
+            maxW="none"
+            mx={0}
+            bg="#05050b"
+            color="gray.100"
+            px={{base: 4, lg: 8}}
+            py={{base: 6, lg: 10}}
+            minH="100%"
+            backgroundImage="radial-gradient(circle at 15% -10%, rgba(59, 79, 146, 0.28), transparent 42%), radial-gradient(circle at 90% 0%, rgba(162, 89, 255, 0.18), transparent 28%)"
         >
             <Heading as="h1" srOnly>
                 <FormattedMessage
@@ -668,7 +677,16 @@ const ProductDetail = () => {
                     )}
             </Helmet>
 
-            <Stack spacing={16}>
+            <Stack
+                spacing={16}
+                maxW="container.xl"
+                mx="auto"
+                border="1px solid"
+                borderColor="rgba(120, 124, 169, 0.35)"
+                borderRadius="xl"
+                bg="rgba(7, 8, 16, 0.88)"
+                p={{base: 4, lg: 6}}
+            >
                 {isProductASet || isProductABundle ? (
                     <Fragment>
                         <Island hydrateOn={'visible'}>

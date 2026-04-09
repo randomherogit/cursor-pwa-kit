@@ -22,7 +22,9 @@ export default {
     baseStyle: {
         container: {
             width: 'full',
-            background: 'gray.900'
+            background: '#05050b',
+            borderTop: '1px solid',
+            borderColor: 'rgba(120, 124, 169, 0.35)'
         },
         content: {
             maxWidth: 'container.xxl',
